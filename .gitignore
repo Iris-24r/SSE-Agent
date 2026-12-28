@@ -1,0 +1,24 @@
+# Credentials and local settings
+.env
+.env.*
+!.env.example
+*.pem
+*.key
+secrets.*
+credentials.*
+config/*local*
+# Python environments, notebook caches and local outputs
+__pycache__/
+*.py[cod]
+.venv/
+venv/
+.ipynb_checkpoints/
+.pytest_cache/
+output/
+v7_unified_results/
+# Editors and operating systems
+.idea/
+.vscode/
+.DS_Store
+Thumbs.db
+desktop.ini

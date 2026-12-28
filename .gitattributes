@@ -1,0 +1,4 @@
+# Keep the exact file bytes used for the spectrum and archive checksums.
+* -text
+*.pdf binary
+*.png binary
