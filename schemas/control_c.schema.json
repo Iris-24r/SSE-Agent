@@ -1,0 +1,120 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "control_c",
+  "oneOf": [
+    {
+      "type": "object",
+      "properties": {
+        "action": {
+          "const": "report_sigma"
+        },
+        "reportable_R_ohm": {
+          "type": "number"
+        },
+        "reportable_sigma_mS_cm": {
+          "type": "number"
+        },
+        "diagnostic_R_ohm": {
+          "type": "number"
+        },
+        "diagnostic_weighted_rmse_pct": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "triggered_rules": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "action",
+        "reportable_R_ohm",
+        "reportable_sigma_mS_cm",
+        "diagnostic_R_ohm",
+        "diagnostic_weighted_rmse_pct",
+        "triggered_rules"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "action": {
+          "const": "report_R_only"
+        },
+        "reportable_R_ohm": {
+          "type": "number"
+        },
+        "reportable_sigma_mS_cm": {
+          "type": "null"
+        },
+        "diagnostic_R_ohm": {
+          "type": "number"
+        },
+        "diagnostic_weighted_rmse_pct": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "triggered_rules": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "action",
+        "reportable_R_ohm",
+        "reportable_sigma_mS_cm",
+        "diagnostic_R_ohm",
+        "diagnostic_weighted_rmse_pct",
+        "triggered_rules"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "action": {
+          "const": "reject_unreliable"
+        },
+        "reportable_R_ohm": {
+          "type": "null"
+        },
+        "reportable_sigma_mS_cm": {
+          "type": "null"
+        },
+        "diagnostic_R_ohm": {
+          "type": "number"
+        },
+        "diagnostic_weighted_rmse_pct": {
+          "type": [
+            "number",
+            "null"
+          ]
+        },
+        "triggered_rules": {
+          "type": "array",
+          "items": {
+            "type": "string"
+          }
+        }
+      },
+      "required": [
+        "action",
+        "reportable_R_ohm",
+        "reportable_sigma_mS_cm",
+        "diagnostic_R_ohm",
+        "diagnostic_weighted_rmse_pct",
+        "triggered_rules"
+      ],
+      "additionalProperties": false
+    }
+  ]
+}

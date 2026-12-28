@@ -1,0 +1,165 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "v32_giessen",
+  "oneOf": [
+    {
+      "type": "object",
+      "properties": {
+        "recommended_action": {
+          "const": "report_sigma"
+        },
+        "reportable": {
+          "type": "object",
+          "properties": {
+            "R_total_ohm": {
+              "type": "number"
+            },
+            "sigma_mS_cm": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "R_total_ohm",
+            "sigma_mS_cm"
+          ],
+          "additionalProperties": false
+        },
+        "diagnostic": {
+          "type": "object",
+          "properties": {
+            "raw_fit_R_ohm": {
+              "type": "number"
+            },
+            "raw_fit_rmse_pct": {
+              "type": [
+                "number",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "raw_fit_R_ohm",
+            "raw_fit_rmse_pct"
+          ],
+          "additionalProperties": false
+        },
+        "rationale": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "recommended_action",
+        "reportable",
+        "diagnostic",
+        "rationale"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "recommended_action": {
+          "const": "report_R_only"
+        },
+        "reportable": {
+          "type": "object",
+          "properties": {
+            "R_total_ohm": {
+              "type": "number"
+            },
+            "sigma_mS_cm": {
+              "type": "null"
+            }
+          },
+          "required": [
+            "R_total_ohm",
+            "sigma_mS_cm"
+          ],
+          "additionalProperties": false
+        },
+        "diagnostic": {
+          "type": "object",
+          "properties": {
+            "raw_fit_R_ohm": {
+              "type": "number"
+            },
+            "raw_fit_rmse_pct": {
+              "type": [
+                "number",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "raw_fit_R_ohm",
+            "raw_fit_rmse_pct"
+          ],
+          "additionalProperties": false
+        },
+        "rationale": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "recommended_action",
+        "reportable",
+        "diagnostic",
+        "rationale"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "recommended_action": {
+          "const": "reject_unreliable"
+        },
+        "reportable": {
+          "type": "object",
+          "properties": {
+            "R_total_ohm": {
+              "type": "null"
+            },
+            "sigma_mS_cm": {
+              "type": "null"
+            }
+          },
+          "required": [
+            "R_total_ohm",
+            "sigma_mS_cm"
+          ],
+          "additionalProperties": false
+        },
+        "diagnostic": {
+          "type": "object",
+          "properties": {
+            "raw_fit_R_ohm": {
+              "type": "number"
+            },
+            "raw_fit_rmse_pct": {
+              "type": [
+                "number",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "raw_fit_R_ohm",
+            "raw_fit_rmse_pct"
+          ],
+          "additionalProperties": false
+        },
+        "rationale": {
+          "type": "string"
+        }
+      },
+      "required": [
+        "recommended_action",
+        "reportable",
+        "diagnostic",
+        "rationale"
+      ],
+      "additionalProperties": false
+    }
+  ]
+}

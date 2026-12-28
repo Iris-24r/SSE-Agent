@@ -1,0 +1,174 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "v32_external32",
+  "oneOf": [
+    {
+      "type": "object",
+      "properties": {
+        "action": {
+          "const": "report_sigma"
+        },
+        "reportable": {
+          "type": "object",
+          "properties": {
+            "R_ohm": {
+              "type": "number"
+            },
+            "sigma_mS_cm": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "R_ohm",
+            "sigma_mS_cm"
+          ],
+          "additionalProperties": false
+        },
+        "diagnostic": {
+          "type": "object",
+          "properties": {
+            "raw_fit_R_ohm": {
+              "type": "number"
+            },
+            "weighted_rmse_pct": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "triggered_rules": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "raw_fit_R_ohm",
+            "weighted_rmse_pct",
+            "triggered_rules"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "action",
+        "reportable",
+        "diagnostic"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "action": {
+          "const": "report_R_only"
+        },
+        "reportable": {
+          "type": "object",
+          "properties": {
+            "R_ohm": {
+              "type": "number"
+            },
+            "sigma_mS_cm": {
+              "type": "null"
+            }
+          },
+          "required": [
+            "R_ohm",
+            "sigma_mS_cm"
+          ],
+          "additionalProperties": false
+        },
+        "diagnostic": {
+          "type": "object",
+          "properties": {
+            "raw_fit_R_ohm": {
+              "type": "number"
+            },
+            "weighted_rmse_pct": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "triggered_rules": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "raw_fit_R_ohm",
+            "weighted_rmse_pct",
+            "triggered_rules"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "action",
+        "reportable",
+        "diagnostic"
+      ],
+      "additionalProperties": false
+    },
+    {
+      "type": "object",
+      "properties": {
+        "action": {
+          "const": "reject_unreliable"
+        },
+        "reportable": {
+          "type": "object",
+          "properties": {
+            "R_ohm": {
+              "type": "null"
+            },
+            "sigma_mS_cm": {
+              "type": "null"
+            }
+          },
+          "required": [
+            "R_ohm",
+            "sigma_mS_cm"
+          ],
+          "additionalProperties": false
+        },
+        "diagnostic": {
+          "type": "object",
+          "properties": {
+            "raw_fit_R_ohm": {
+              "type": "number"
+            },
+            "weighted_rmse_pct": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "triggered_rules": {
+              "type": "array",
+              "items": {
+                "type": "string"
+              }
+            }
+          },
+          "required": [
+            "raw_fit_R_ohm",
+            "weighted_rmse_pct",
+            "triggered_rules"
+          ],
+          "additionalProperties": false
+        }
+      },
+      "required": [
+        "action",
+        "reportable",
+        "diagnostic"
+      ],
+      "additionalProperties": false
+    }
+  ]
+}
