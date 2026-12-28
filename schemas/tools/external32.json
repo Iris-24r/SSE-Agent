@@ -1,0 +1,109 @@
+{
+  "TOOLS_SCHEMA": [
+    {
+      "type": "function",
+      "function": {
+        "name": "inspect_eis_file",
+        "description": "Inspect raw EIS file columns, valid capacitive point count, and imaginary sign convention.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "file_path": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "file_path"
+          ]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "fit_eis_spectrum",
+        "description": "Fit EIS spectrum using the frozen modulus-weighted CNLS deterministic physics kernel.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "file_path": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "file_path"
+          ]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "compute_conductivity",
+        "description": "Compute ionic conductivity in mS/cm from resistance (ohm), thickness (cm), and area (cm^2).",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "R_ohm": {
+              "type": "number"
+            },
+            "thickness_cm": {
+              "type": "number"
+            },
+            "area_cm2": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "R_ohm",
+            "thickness_cm",
+            "area_cm2"
+          ]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "run_reliability_rules",
+        "description": "Evaluate hard scientific reliability rules R-E2E-01 through R-E2E-05 using flat scalar arguments.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "converged": {
+              "type": "boolean"
+            },
+            "weighted_rmse_pct": {
+              "type": "number"
+            },
+            "R_ohm": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "n_fit_points": {
+              "type": "integer"
+            },
+            "has_geometry": {
+              "type": "boolean"
+            },
+            "sigma_mS_cm": {
+              "type": [
+                "number",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "converged",
+            "weighted_rmse_pct",
+            "R_ohm",
+            "n_fit_points",
+            "has_geometry"
+          ]
+        }
+      }
+    }
+  ]
+}

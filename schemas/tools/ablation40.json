@@ -1,0 +1,116 @@
+{
+  "TOOL_SCHEMAS_NO_RULES": [
+    {
+      "type": "function",
+      "function": {
+        "name": "inspect_raw_eis_file",
+        "description": "Inspect the cycle count, frequency range and imaginary-part sign convention in a raw EIS file.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "file_path": {
+              "type": "string"
+            },
+            "cycle_number": {
+              "type": "integer",
+              "default": 1
+            }
+          },
+          "required": [
+            "file_path"
+          ]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "fit_raw_eis_spectrum",
+        "description": "Perform a deterministic modulus-weighted equivalent-circuit fit to the raw EIS spectrum and return total resistance R_total_ohm and RMSE.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "file_path": {
+              "type": "string"
+            },
+            "cycle_number": {
+              "type": "integer",
+              "default": 1
+            },
+            "invert_imag": {
+              "type": "boolean",
+              "default": false
+            },
+            "trim_inductive": {
+              "type": "boolean",
+              "default": true
+            }
+          },
+          "required": [
+            "file_path"
+          ]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "compute_conductivity_from_R",
+        "description": "Calculate ionic conductivity sigma (mS/cm) from total resistance R (Ohm), pellet thickness thickness_mm and electrode diameter diameter_mm.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "R_total_ohm": {
+              "type": "number"
+            },
+            "thickness_mm": {
+              "type": [
+                "number",
+                "null"
+              ]
+            },
+            "diameter_mm": {
+              "type": [
+                "number",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "R_total_ohm"
+          ]
+        }
+      }
+    }
+  ],
+  "TOOL_SCHEMA_RULES": {
+    "type": "function",
+    "function": {
+      "name": "run_reliability_rules_e2e",
+      "description": "Apply the deterministic scientific reliability rules to the fit and conductivity results.",
+      "parameters": {
+        "type": "object",
+        "properties": {
+          "fit_result": {
+            "type": "object"
+          },
+          "cond_result": {
+            "type": [
+              "object",
+              "null"
+            ]
+          },
+          "temperature_C": {
+            "type": [
+              "number",
+              "null"
+            ]
+          }
+        },
+        "required": [
+          "fit_result"
+        ]
+      }
+    }
+  }
+}

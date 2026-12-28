@@ -1,0 +1,88 @@
+{
+  "TOOLS_OPENAI": [
+    {
+      "type": "function",
+      "function": {
+        "name": "fit_eis_spectrum",
+        "description": "Fit EIS spectrum.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "file_path": {
+              "type": "string"
+            }
+          },
+          "required": [
+            "file_path"
+          ]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "compute_conductivity",
+        "description": "Compute sigma_mS_cm.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "R_ohm": {
+              "type": "number"
+            },
+            "thickness_cm": {
+              "type": "number"
+            },
+            "area_cm2": {
+              "type": "number"
+            }
+          },
+          "required": [
+            "R_ohm",
+            "thickness_cm",
+            "area_cm2"
+          ]
+        }
+      }
+    },
+    {
+      "type": "function",
+      "function": {
+        "name": "run_reliability_rules",
+        "description": "Run R-E2E-01..05.",
+        "parameters": {
+          "type": "object",
+          "properties": {
+            "converged": {
+              "type": "boolean"
+            },
+            "weighted_rmse_pct": {
+              "type": "number"
+            },
+            "R_ohm": {
+              "type": "number"
+            },
+            "n_fit_points": {
+              "type": "integer"
+            },
+            "has_geometry": {
+              "type": "boolean"
+            },
+            "sigma_mS_cm": {
+              "type": [
+                "number",
+                "null"
+              ]
+            }
+          },
+          "required": [
+            "converged",
+            "weighted_rmse_pct",
+            "R_ohm",
+            "n_fit_points",
+            "has_geometry"
+          ]
+        }
+      }
+    }
+  ]
+}
