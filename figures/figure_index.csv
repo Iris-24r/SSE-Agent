@@ -1,0 +1,6 @@
+﻿figure_id,description,source_data_files
+Figure_1,Giessen 51-cycle C_eff/A physical separation (581x gap) & G2 Rs_CPE fallback error recovery,F1_giessen51_unified_audit.csv; F1_giessen51_author_refs.csv
+Figure_2,"Independent external author ground-truth validation on AFM 2025 & JMCA 2026 (real-area 14,510x gap & AFM conductivity parity)",F2_ext32_independent_ground_truth.csv
+Figure_3,Single-arc physical boundary on JMCA 2026 garnet double-arc spectra (EXT32-26 & EXT32-23),F3_jmca_double_arc_points.csv; F3_jmca_double_arc_parameters.csv
+Figure_4,Unified-kernel (Frozen Kernel) Giessen 40 ablation & Neutral-16 cross-model validation,F4_F5_unified_benchmark_2408_summary.csv
+Figure_5,External 32-spectrum cross-lab contract generalization (512/512) & Mode B regex vs LLM boundary,F4_F5_unified_benchmark_2408_summary.csv
