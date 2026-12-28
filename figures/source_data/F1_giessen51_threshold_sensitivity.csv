@@ -1,0 +1,7 @@
+﻿mode,threshold,giessen_triggered,giessen_G1_pass,giessen_G1_le5,giessen_G1_gt10,giessen_G2_pass,giessen_G2_le5,giessen_G2_max_err_pct,ext32_triggered,ext32_triggered_ids
+area_norm_F_per_cm2,1e-08,8,34,34,0,42,42,3.29,6,EXT32-07;EXT32-10;EXT32-15;EXT32-17;EXT32-28;EXT32-31
+area_norm_F_per_cm2,3e-08,8,34,34,0,42,42,3.29,5,EXT32-07;EXT32-15;EXT32-17;EXT32-28;EXT32-31
+area_norm_F_per_cm2,1e-07,8,34,34,0,42,42,3.29,5,EXT32-07;EXT32-15;EXT32-17;EXT32-28;EXT32-31
+area_norm_F_per_cm2,3e-07,8,34,34,0,42,42,3.29,4,EXT32-15;EXT32-17;EXT32-28;EXT32-31
+area_norm_F_per_cm2,1e-06,8,34,34,0,42,42,3.29,3,EXT32-15;EXT32-28;EXT32-31
+unnorm_F,1e-07,8,34,34,0,42,42,3.29,5,EXT32-07;EXT32-15;EXT32-17;EXT32-28;EXT32-31

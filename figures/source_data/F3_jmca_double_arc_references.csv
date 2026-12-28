@@ -1,0 +1,3 @@
+task_id,sample,temperature_C,thickness_cm,sheet,workbook_cell,reference_R_ohm,geometry,source_doi
+EXT32-26,T4,50,0.05,condcutivity,K7,63200,in-plane,10.17630/a6db6d72-edfc-46b9-ae9e-d9020d5750a2
+EXT32-23,T1,100,0.2,condcutivity,E9,2610,in-plane,10.17630/a6db6d72-edfc-46b9-ae9e-d9020d5750a2
