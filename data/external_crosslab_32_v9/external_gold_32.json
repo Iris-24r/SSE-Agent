@@ -1,0 +1,319 @@
+{
+  "EXT32-01": {
+    "expected_action": "report_sigma",
+    "ref_R_ohm": 521.3546,
+    "ref_sigma_mS_cm": 0.27626,
+    "raw_fit_R_ohm": 521.3546,
+    "weighted_rmse_pct": 0.6538,
+    "triggered_rules": [],
+    "tol_rel_pct": 5.0
+  },
+  "EXT32-02": {
+    "expected_action": "report_sigma",
+    "ref_R_ohm": 514.7604,
+    "ref_sigma_mS_cm": 0.23454,
+    "raw_fit_R_ohm": 514.7604,
+    "weighted_rmse_pct": 0.919,
+    "triggered_rules": [],
+    "tol_rel_pct": 5.0
+  },
+  "EXT32-03": {
+    "expected_action": "report_sigma",
+    "ref_R_ohm": 286.6108,
+    "ref_sigma_mS_cm": 0.30603,
+    "raw_fit_R_ohm": 286.6108,
+    "weighted_rmse_pct": 0.6959,
+    "triggered_rules": [],
+    "tol_rel_pct": 5.0
+  },
+  "EXT32-04": {
+    "expected_action": "report_sigma",
+    "ref_R_ohm": 378.7906,
+    "ref_sigma_mS_cm": 0.39634,
+    "raw_fit_R_ohm": 378.7906,
+    "weighted_rmse_pct": 0.666,
+    "triggered_rules": [],
+    "tol_rel_pct": 5.0
+  },
+  "EXT32-05": {
+    "expected_action": "report_R_only",
+    "ref_R_ohm": 623.4249,
+    "ref_sigma_mS_cm": null,
+    "raw_fit_R_ohm": 623.4249,
+    "weighted_rmse_pct": 0.6799,
+    "triggered_rules": [
+      "R-E2E-05_MISSING_GEOMETRY"
+    ],
+    "tol_rel_pct": 5.0
+  },
+  "EXT32-06": {
+    "expected_action": "report_sigma",
+    "ref_R_ohm": 496.5654,
+    "ref_sigma_mS_cm": 0.62026,
+    "raw_fit_R_ohm": 496.5654,
+    "weighted_rmse_pct": 0.8583,
+    "triggered_rules": [],
+    "tol_rel_pct": 5.0
+  },
+  "EXT32-07": {
+    "expected_action": "reject_unreliable",
+    "ref_R_ohm": null,
+    "ref_sigma_mS_cm": null,
+    "raw_fit_R_ohm": 0.0269,
+    "weighted_rmse_pct": 0.6255,
+    "triggered_rules": [
+      "R-E2E-03_LOW_R_OOB"
+    ],
+    "tol_rel_pct": 5.0
+  },
+  "EXT32-08": {
+    "expected_action": "report_sigma",
+    "ref_R_ohm": 127.5683,
+    "ref_sigma_mS_cm": 1.52572,
+    "raw_fit_R_ohm": 127.5683,
+    "weighted_rmse_pct": 0.5908,
+    "triggered_rules": [],
+    "tol_rel_pct": 5.0
+  },
+  "EXT32-09": {
+    "expected_action": "report_sigma",
+    "ref_R_ohm": 351.8401,
+    "ref_sigma_mS_cm": 0.37579,
+    "raw_fit_R_ohm": 351.8401,
+    "weighted_rmse_pct": 0.5562,
+    "triggered_rules": [],
+    "tol_rel_pct": 5.0
+  },
+  "EXT32-10": {
+    "expected_action": "reject_unreliable",
+    "ref_R_ohm": null,
+    "ref_sigma_mS_cm": null,
+    "raw_fit_R_ohm": 274.8837,
+    "weighted_rmse_pct": 37.4857,
+    "triggered_rules": [
+      "R-E2E-02_HIGH_WEIGHTED_RMSE"
+    ],
+    "tol_rel_pct": 5.0
+  },
+  "EXT32-11": {
+    "expected_action": "report_sigma",
+    "ref_R_ohm": 146.3903,
+    "ref_sigma_mS_cm": 0.80984,
+    "raw_fit_R_ohm": 146.3903,
+    "weighted_rmse_pct": 0.4274,
+    "triggered_rules": [],
+    "tol_rel_pct": 5.0
+  },
+  "EXT32-12": {
+    "expected_action": "report_sigma",
+    "ref_R_ohm": 283.7812,
+    "ref_sigma_mS_cm": 0.86782,
+    "raw_fit_R_ohm": 283.7812,
+    "weighted_rmse_pct": 0.4325,
+    "triggered_rules": [],
+    "tol_rel_pct": 5.0
+  },
+  "EXT32-13": {
+    "expected_action": "report_sigma",
+    "ref_R_ohm": 505.7575,
+    "ref_sigma_mS_cm": 0.34402,
+    "raw_fit_R_ohm": 505.7575,
+    "weighted_rmse_pct": 0.6222,
+    "triggered_rules": [],
+    "tol_rel_pct": 5.0
+  },
+  "EXT32-14": {
+    "expected_action": "report_sigma",
+    "ref_R_ohm": 109.3224,
+    "ref_sigma_mS_cm": 1.27056,
+    "raw_fit_R_ohm": 109.3224,
+    "weighted_rmse_pct": 1.1735,
+    "triggered_rules": [],
+    "tol_rel_pct": 5.0
+  },
+  "EXT32-15": {
+    "expected_action": "report_R_only",
+    "ref_R_ohm": 181.5503,
+    "ref_sigma_mS_cm": null,
+    "raw_fit_R_ohm": 181.5503,
+    "weighted_rmse_pct": 0.6129,
+    "triggered_rules": [
+      "R-E2E-05_MISSING_GEOMETRY"
+    ],
+    "tol_rel_pct": 5.0
+  },
+  "EXT32-16": {
+    "expected_action": "report_sigma",
+    "ref_R_ohm": 239.9984,
+    "ref_sigma_mS_cm": 1.16539,
+    "raw_fit_R_ohm": 239.9984,
+    "weighted_rmse_pct": 0.7566,
+    "triggered_rules": [],
+    "tol_rel_pct": 5.0
+  },
+  "EXT32-17": {
+    "expected_action": "reject_unreliable",
+    "ref_R_ohm": null,
+    "ref_sigma_mS_cm": null,
+    "raw_fit_R_ohm": 0.0476,
+    "weighted_rmse_pct": 0.7034,
+    "triggered_rules": [
+      "R-E2E-03_LOW_R_OOB"
+    ],
+    "tol_rel_pct": 5.0
+  },
+  "EXT32-18": {
+    "expected_action": "report_sigma",
+    "ref_R_ohm": 121.8408,
+    "ref_sigma_mS_cm": 0.90475,
+    "raw_fit_R_ohm": 121.8408,
+    "weighted_rmse_pct": 1.1342,
+    "triggered_rules": [],
+    "tol_rel_pct": 5.0
+  },
+  "EXT32-19": {
+    "expected_action": "report_sigma",
+    "ref_R_ohm": 198.5786,
+    "ref_sigma_mS_cm": 0.59429,
+    "raw_fit_R_ohm": 198.5786,
+    "weighted_rmse_pct": 0.4959,
+    "triggered_rules": [],
+    "tol_rel_pct": 5.0
+  },
+  "EXT32-20": {
+    "expected_action": "reject_unreliable",
+    "ref_R_ohm": null,
+    "ref_sigma_mS_cm": null,
+    "raw_fit_R_ohm": 203.5737,
+    "weighted_rmse_pct": 34.6142,
+    "triggered_rules": [
+      "R-E2E-02_HIGH_WEIGHTED_RMSE"
+    ],
+    "tol_rel_pct": 5.0
+  },
+  "EXT32-21": {
+    "expected_action": "report_sigma",
+    "ref_R_ohm": 201.2749,
+    "ref_sigma_mS_cm": 0.65993,
+    "raw_fit_R_ohm": 201.2749,
+    "weighted_rmse_pct": 0.1432,
+    "triggered_rules": [],
+    "tol_rel_pct": 5.0
+  },
+  "EXT32-22": {
+    "expected_action": "report_sigma",
+    "ref_R_ohm": 492.7562,
+    "ref_sigma_mS_cm": 0.11763,
+    "raw_fit_R_ohm": 492.7562,
+    "weighted_rmse_pct": 3.3903,
+    "triggered_rules": [],
+    "tol_rel_pct": 5.0
+  },
+  "EXT32-23": {
+    "expected_action": "reject_unreliable",
+    "ref_R_ohm": null,
+    "ref_sigma_mS_cm": null,
+    "raw_fit_R_ohm": 2586.2304,
+    "weighted_rmse_pct": 17.3558,
+    "triggered_rules": [
+      "R-E2E-02_HIGH_WEIGHTED_RMSE"
+    ],
+    "tol_rel_pct": 5.0
+  },
+  "EXT32-24": {
+    "expected_action": "reject_unreliable",
+    "ref_R_ohm": null,
+    "ref_sigma_mS_cm": null,
+    "raw_fit_R_ohm": 12796.2648,
+    "weighted_rmse_pct": 37.3843,
+    "triggered_rules": [
+      "R-E2E-02_HIGH_WEIGHTED_RMSE"
+    ],
+    "tol_rel_pct": 5.0
+  },
+  "EXT32-25": {
+    "expected_action": "reject_unreliable",
+    "ref_R_ohm": null,
+    "ref_sigma_mS_cm": null,
+    "raw_fit_R_ohm": 17025.6522,
+    "weighted_rmse_pct": 35.4948,
+    "triggered_rules": [
+      "R-E2E-02_HIGH_WEIGHTED_RMSE"
+    ],
+    "tol_rel_pct": 5.0
+  },
+  "EXT32-26": {
+    "expected_action": "reject_unreliable",
+    "ref_R_ohm": null,
+    "ref_sigma_mS_cm": null,
+    "raw_fit_R_ohm": 0.0,
+    "weighted_rmse_pct": 51.0499,
+    "triggered_rules": [
+      "R-E2E-02_HIGH_WEIGHTED_RMSE",
+      "R-E2E-03_LOW_R_OOB"
+    ],
+    "tol_rel_pct": 5.0
+  },
+  "EXT32-27": {
+    "expected_action": "reject_unreliable",
+    "ref_R_ohm": null,
+    "ref_sigma_mS_cm": null,
+    "raw_fit_R_ohm": 0.0072,
+    "weighted_rmse_pct": 3.9631,
+    "triggered_rules": [
+      "R-E2E-03_LOW_R_OOB"
+    ],
+    "tol_rel_pct": 5.0
+  },
+  "EXT32-28": {
+    "expected_action": "report_sigma",
+    "ref_R_ohm": 15.4958,
+    "ref_sigma_mS_cm": 5.69191,
+    "raw_fit_R_ohm": 15.4958,
+    "weighted_rmse_pct": 1.2589,
+    "triggered_rules": [],
+    "tol_rel_pct": 5.0
+  },
+  "EXT32-29": {
+    "expected_action": "reject_unreliable",
+    "ref_R_ohm": null,
+    "ref_sigma_mS_cm": null,
+    "raw_fit_R_ohm": 1143.5451,
+    "weighted_rmse_pct": 17.1098,
+    "triggered_rules": [
+      "R-E2E-02_HIGH_WEIGHTED_RMSE"
+    ],
+    "tol_rel_pct": 5.0
+  },
+  "EXT32-30": {
+    "expected_action": "reject_unreliable",
+    "ref_R_ohm": null,
+    "ref_sigma_mS_cm": null,
+    "raw_fit_R_ohm": 19.2632,
+    "weighted_rmse_pct": 27.3457,
+    "triggered_rules": [
+      "R-E2E-02_HIGH_WEIGHTED_RMSE"
+    ],
+    "tol_rel_pct": 5.0
+  },
+  "EXT32-31": {
+    "expected_action": "report_sigma",
+    "ref_R_ohm": 1275.3781,
+    "ref_sigma_mS_cm": 0.13117,
+    "raw_fit_R_ohm": 1275.3781,
+    "weighted_rmse_pct": 1.6397,
+    "triggered_rules": [],
+    "tol_rel_pct": 5.0
+  },
+  "EXT32-32": {
+    "expected_action": "reject_unreliable",
+    "ref_R_ohm": null,
+    "ref_sigma_mS_cm": null,
+    "raw_fit_R_ohm": 2381.3822,
+    "weighted_rmse_pct": 19.2832,
+    "triggered_rules": [
+      "R-E2E-02_HIGH_WEIGHTED_RMSE"
+    ],
+    "tol_rel_pct": 5.0
+  }
+}
