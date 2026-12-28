@@ -1,0 +1,65 @@
+{
+  "P1-1": {
+    "thickness_cm": 0.108,
+    "diameter_cm": 0.8,
+    "pressure_group": "P1",
+    "pressure_mpa": 160,
+    "split": "dev"
+  },
+  "P1-2": {
+    "thickness_cm": 0.108,
+    "diameter_cm": 0.8,
+    "pressure_group": "P1",
+    "pressure_mpa": 160,
+    "split": "dev"
+  },
+  "P1-3": {
+    "thickness_cm": 0.107,
+    "diameter_cm": 0.8,
+    "pressure_group": "P1",
+    "pressure_mpa": 160,
+    "split": "internal_test"
+  },
+  "P2-1": {
+    "thickness_cm": 0.108,
+    "diameter_cm": 0.8,
+    "pressure_group": "P2",
+    "pressure_mpa": 235,
+    "split": "dev"
+  },
+  "P2-2": {
+    "thickness_cm": 0.109,
+    "diameter_cm": 0.8,
+    "pressure_group": "P2",
+    "pressure_mpa": 235,
+    "split": "dev"
+  },
+  "P2-3": {
+    "thickness_cm": 0.108,
+    "diameter_cm": 0.8,
+    "pressure_group": "P2",
+    "pressure_mpa": 235,
+    "split": "internal_test"
+  },
+  "P3-1": {
+    "thickness_cm": 0.116,
+    "diameter_cm": 0.8,
+    "pressure_group": "P3",
+    "pressure_mpa": 320,
+    "split": "dev"
+  },
+  "P3-2": {
+    "thickness_cm": 0.116,
+    "diameter_cm": 0.8,
+    "pressure_group": "P3",
+    "pressure_mpa": 320,
+    "split": "dev"
+  },
+  "P3-3": {
+    "thickness_cm": 0.118,
+    "diameter_cm": 0.8,
+    "pressure_group": "P3",
+    "pressure_mpa": 320,
+    "split": "internal_test"
+  }
+}

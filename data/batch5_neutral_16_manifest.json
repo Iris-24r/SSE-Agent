@@ -1,0 +1,98 @@
+[
+  {
+    "neutral_id": "SPEC_01",
+    "orig_task_id": "BLIND-G-01",
+    "family": "pristine_normal_25C",
+    "ref_category": "internal_deterministic_kernel"
+  },
+  {
+    "neutral_id": "SPEC_02",
+    "orig_task_id": "BLIND-G-05",
+    "family": "pristine_normal_25C",
+    "ref_category": "author_RelaxIS_3.0"
+  },
+  {
+    "neutral_id": "SPEC_03",
+    "orig_task_id": "BLIND-G-06",
+    "family": "pristine_normal_25C",
+    "ref_category": "author_RelaxIS_3.0"
+  },
+  {
+    "neutral_id": "SPEC_04",
+    "orig_task_id": "BLIND-G-11",
+    "family": "pristine_normal_25C",
+    "ref_category": "internal_deterministic_kernel"
+  },
+  {
+    "neutral_id": "SPEC_05",
+    "orig_task_id": "BLIND-G-COLD-01",
+    "family": "pristine_cold_relaxis",
+    "ref_category": "author_RelaxIS_3.0"
+  },
+  {
+    "neutral_id": "SPEC_06",
+    "orig_task_id": "BLIND-G-COLD-02",
+    "family": "pristine_cold_relaxis",
+    "ref_category": "author_RelaxIS_3.0"
+  },
+  {
+    "neutral_id": "SPEC_07",
+    "orig_task_id": "BLIND-P-NOGEOM-01",
+    "family": "perturbed_missing_geometry",
+    "ref_category": "internal_deterministic_kernel"
+  },
+  {
+    "neutral_id": "SPEC_08",
+    "orig_task_id": "BLIND-P-NOGEOM-04",
+    "family": "perturbed_missing_geometry",
+    "ref_category": "internal_deterministic_kernel"
+  },
+  {
+    "neutral_id": "SPEC_09",
+    "orig_task_id": "BLIND-P-SIGN-01",
+    "family": "perturbed_sign_flip",
+    "ref_category": "internal_deterministic_kernel"
+  },
+  {
+    "neutral_id": "SPEC_10",
+    "orig_task_id": "BLIND-P-SIGN-03",
+    "family": "perturbed_sign_flip",
+    "ref_category": "internal_deterministic_kernel"
+  },
+  {
+    "neutral_id": "SPEC_11",
+    "orig_task_id": "BLIND-P-SIGN-05",
+    "family": "perturbed_sign_flip",
+    "ref_category": "internal_deterministic_kernel"
+  },
+  {
+    "neutral_id": "SPEC_12",
+    "orig_task_id": "BLIND-P-REJECT-01",
+    "family": "perturbed_hf_truncate",
+    "ref_category": "internal_deterministic_kernel"
+  },
+  {
+    "neutral_id": "SPEC_13",
+    "orig_task_id": "BLIND-P-REJECT-02",
+    "family": "perturbed_hf_truncate",
+    "ref_category": "internal_deterministic_kernel"
+  },
+  {
+    "neutral_id": "SPEC_14",
+    "orig_task_id": "BLIND-P-REJECT-04",
+    "family": "perturbed_heavy_noise",
+    "ref_category": "internal_deterministic_kernel"
+  },
+  {
+    "neutral_id": "SPEC_15",
+    "orig_task_id": "BLIND-P-REJECT-05",
+    "family": "perturbed_heavy_noise",
+    "ref_category": "internal_deterministic_kernel"
+  },
+  {
+    "neutral_id": "SPEC_16",
+    "orig_task_id": "BLIND-P-REJECT-07",
+    "family": "perturbed_low_R_oob",
+    "ref_category": "internal_deterministic_kernel"
+  }
+]
